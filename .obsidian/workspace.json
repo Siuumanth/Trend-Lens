@@ -169,8 +169,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "b9fc1091ef513af8",
+  "active": "a4c727e56e3be714",
   "lastOpenFiles": [
+    "tests/newsAPI.ipynb",
+    "tests/tempCodeRunnerFile.py",
+    "tests/test.py",
+    "tests/pytrends.ipynb",
+    "tests/pytrends",
     "notes.md",
     "Notes/LLM flow.md",
     "Notes"
